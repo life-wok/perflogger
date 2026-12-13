@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "perflogger",
+  "version": "${version}",
+  "name": "Perf Logger",
+  "description": "Client-side performance logger: records FPS, tick times, memory, GC, entities, ping and your mod list to a log file so you can see what's slowing Minecraft down.",
+  "authors": ["life-wok"],
+  "contact": {
+    "homepage": "https://github.com/life-wok/perflogger",
+    "sources": "https://github.com/life-wok/perflogger",
+    "issues": "https://github.com/life-wok/perflogger/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.perflogger.PerfLoggerMod"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": ">=26.2", "java": ">=25", "fabric-api": "*" }
+}
