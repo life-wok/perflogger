@@ -149,7 +149,6 @@ public class PerfLoggerMod implements ClientModInitializer {
     private void analyse(Minecraft mc) {
         double secs = (System.nanoTime() - windowStart) / 1e9;
         int f = frames;
-        boolean hudHidden = mc.options.hideGui;   // F1 stops our frame counter
         double fps = f / secs;
         double worstFrameMs = worstFrameNs / 1e6;
         double avgTickMs = ticks == 0 ? 0 : (tickSumNs / (double) ticks) / 1e6;
@@ -191,7 +190,7 @@ public class PerfLoggerMod implements ClientModInitializer {
                 now(), ctx, fps, worstFrameMs, avgTickMs, worstTickMs, srvAvgMs, srvWorstMs, ping,
                 usedMb, maxMb, memPct, gcDeltaCount, gcDeltaMs, entities, chunks, rd, sd);
 
-        boolean rendering = f > 0 && !hudHidden && mc.level != null;
+        boolean rendering = f > 0 && mc.level != null;
         if (rendering && fps < 30) issue("LOW_FPS", String.format("[%s] Average FPS %.1f over the last 5s (renderDist=%d).", ctx, fps, rd));
         if (rendering && worstFrameMs > 250) issue("FRAME_SPIKE", String.format("[%s] A single frame took %.0f ms (stutter). GC in window: %d ms.", ctx, worstFrameMs, gcDeltaMs));
         if (avgTickMs > 20) issue("SLOW_CLIENT_TICK", String.format("[%s] Client ticks average %.1f ms (limit is 50). Likely a mod or too many entities/block entities.", ctx, avgTickMs));
