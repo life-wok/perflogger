@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "perflogger",
+  "version": "${version}",
+  "name": "Perf Logger",
+  "description": "Logs performance problems to logs/perflogger/ so they can be analysed.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.perflogger.PerfLoggerMod"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": ">=26.2", "java": ">=25", "fabric-api": "*" }
+}
