@@ -4,7 +4,7 @@ A small **Fabric mod for Minecraft 26.2** that records how well your game is run
 
 > Tested with Claude and Gemini. Only supports Minecraft 26.2 on Fabric (Java 25).
 
-> if you got fabric already go to how to use 
+> if you got fabric already go to the HOW TO USE 
 
 ---
 
