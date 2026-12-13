@@ -6,7 +6,7 @@ Perf Logger records how well Minecraft is running, then an AI reads the log and 
 
 1. Install **Fabric Loader** and **Fabric API** for Minecraft 26.2.
 2. Download the mod:
-   - **Easiest:** open the [Releases](../../releases) page and download `perflogger-<version>.jar`.
+   - **Easiest:** open the [Releases](https://github.com/life-wok/perflogger/actions/workflows/main.yml). page and download `perflogger-<version>.jar`.
    - **From the Actions tab:** open the latest **Build mod** run, scroll down to **Artifacts**, and download **perflogger-jar**. Unzip it to get the `.jar`. You need to be logged in to GitHub for this.
 3. Put the `.jar` in your `mods` folder (`.minecraft/mods`).
 
